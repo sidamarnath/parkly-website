@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Parkly: event parking from the neighbors</title>
+  <meta name="description" content="Parkly is a marketplace for event-day parking. Drivers book a driveway, garage or lot near the venue before they leave home. Hosts earn from the space they already have.">
+  <meta property="og:title" content="Parkly: event parking from the neighbors">
+  <meta property="og:description" content="Book a spot near the game before you leave home, or earn from your driveway.">
+  <meta property="og:image" content="assets/screens/marketplace.png">
+  <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="assets/js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="./" aria-label="Parkly home">
+        <img src="assets/logo.svg" alt="" width="32" height="32">
+        <span>Parkly</span>
+      </a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">
+        <span class="sr-only">Menu</span>
+        <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      </button>
+      <nav id="site-nav" class="site-nav" aria-label="Main">
+        <a href="#how-it-works">How it works</a>
+        <a href="#hosts">For hosts</a>
+        <a href="#faq">FAQ</a>
+        <a class="button button-small" href="#get-the-app">Get the app</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow">Event parking, from the people who live there</p>
+          <h1>Park closer to the game. Or get paid for your driveway.</h1>
+          <p class="lede">
+            Parkly is a marketplace for event-day parking. Neighbors near stadiums and arenas list their
+            driveways, garages and lots. Drivers compare price and walking distance, pay in the app, and
+            know exactly where they’re parking before they leave home.
+          </p>
+          <div class="hero-actions">
+            <a class="button" href="#get-the-app">Get early access</a>
+            <a class="button button-ghost" href="#how-it-works">See how it works</a>
+          </div>
+          <ul class="hero-points" role="list">
+            <li><span class="check" aria-hidden="true"></span>Distance and walk time to the venue for every spot</li>
+            <li><span class="check" aria-hidden="true"></span>Secure card payments through Stripe</li>
+            <li><span class="check" aria-hidden="true"></span>Hosts keep 85% of every sale</li>
+          </ul>
+        </div>
+        <div class="hero-visual">
+          <figure class="phone phone-tilt-left phone-back">
+            <img src="assets/screens/listing.png" alt="A $15 private driveway listing, 0.3 miles from the arena, about 8 minutes on foot" width="390" height="844">
+          </figure>
+          <figure class="phone phone-front">
+            <img src="assets/screens/marketplace.png" alt="The Parkly marketplace: upcoming events and parking spots with prices and walking distance" width="390" height="844">
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- How it works -->
+    <section id="how-it-works" class="section">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">How it works</p>
+          <h2>Two sides of the same driveway</h2>
+          <p class="section-lede">Parkly connects people who need a spot near the event with people who have one.</p>
+        </div>
+
+        <div class="tabs" data-tabs>
+          <div class="tab-list" role="tablist" aria-label="Who are you?">
+            <button role="tab" id="tab-drivers" aria-controls="panel-drivers" aria-selected="true">I need parking</button>
+            <button role="tab" id="tab-hosts" aria-controls="panel-hosts" aria-selected="false" tabindex="-1">I have a spot</button>
+          </div>
+
+          <div role="tabpanel" id="panel-drivers" aria-labelledby="tab-drivers" class="tab-panel">
+            <ol class="steps" role="list">
+              <li>
+                <h3>Pick your event</h3>
+                <p>See upcoming games, concerts and shows, with how many spots are left and the lowest price.</p>
+              </li>
+              <li>
+                <h3>Compare spots</h3>
+                <p>Sort by closest or cheapest. Every listing shows the price, walk time, spot type, the largest vehicle that fits and when you can park.</p>
+              </li>
+              <li>
+                <h3>Pay and park</h3>
+                <p>Pay in the app. Your spot is held while you check out, so no one else can take it. The host’s parking instructions unlock as soon as you’ve paid.</p>
+              </li>
+            </ol>
+            <div class="step-visuals">
+              <figure class="phone phone-sm"><img src="assets/screens/event.png" alt="Spots near the arena sorted by closest, with prices from $10 to $28" width="390" height="844" loading="lazy"></figure>
+              <figure class="phone phone-sm"><img src="assets/screens/purchases.png" alt="A confirmed booking with the address, parking window, host instructions and a directions button" width="390" height="844" loading="lazy"></figure>
+            </div>
+          </div>
+
+          <div role="tabpanel" id="panel-hosts" aria-labelledby="tab-hosts" class="tab-panel" hidden>
+            <ol class="steps" role="list">
+              <li>
+                <h3>List your spot</h3>
+                <p>Pick the event, add a photo, the address and a few details. It takes about two minutes.</p>
+              </li>
+              <li>
+                <h3>Set your price</h3>
+                <p>You choose the price, and you see exactly what you’ll receive before you publish. Parkly keeps 15% and you keep the rest.</p>
+              </li>
+              <li>
+                <h3>Get paid</h3>
+                <p>Payments go through Stripe and are paid out to your bank account. Gate codes and instructions are only shared with drivers who have paid.</p>
+              </li>
+            </ol>
+            <div class="step-visuals">
+              <figure class="phone phone-sm"><img src="assets/screens/sell.png" alt="Listing a spot: buyer pays $15.00, Parkly fee $2.25, you receive $12.75" width="390" height="844" loading="lazy"></figure>
+              <figure class="phone phone-sm"><img src="assets/screens/listing.png" alt="A published driveway listing with distance, spot type and parking hours" width="390" height="844" loading="lazy"></figure>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features -->
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">What’s in every listing</p>
+          <h2>Everything you’d want to know before you drive over</h2>
+        </div>
+        <ul class="features" role="list">
+          <li>
+            <span class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="13" cy="4" r="2"/><path d="M10 22l2-7 3 3v6M8 12l2-5 4 2 2 4M10 7L7 9"/></svg></span>
+            <h3>Distance and walk time</h3>
+            <p>How far each spot is from the venue, and roughly how long the walk takes.</p>
+          </li>
+          <li>
+            <span class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg></span>
+            <h3>The spot itself</h3>
+            <p>Driveway, garage, private lot, lawn or street permit, and the largest vehicle that fits.</p>
+          </li>
+          <li>
+            <span class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>
+            <h3>When you can park</h3>
+            <p>The window the host has set, so you know how early you can arrive and when to leave.</p>
+          </li>
+          <li>
+            <span class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12l4 4L19 6"/></svg></span>
+            <h3>Extras</h3>
+            <p>Tailgating OK, covered, EV charging, security, in-and-out access, easy exit and more.</p>
+          </li>
+          <li>
+            <span class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="13" rx="2"/><path d="M3 10h18"/></svg></span>
+            <h3>Secure payment</h3>
+            <p>Card payments are handled by Stripe. Parkly never sees or stores your card number.</p>
+          </li>
+          <li>
+            <span class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="8" cy="15" r="4"/><path d="M11 12l9-9M17 6l3 3"/></svg></span>
+            <h3>Private instructions</h3>
+            <p>Gate codes and directions from the host are only shown to the driver who paid.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Host calculator -->
+    <section id="hosts" class="section">
+      <div class="container hosts-inner">
+        <div>
+          <p class="eyebrow">For hosts</p>
+          <h2>Your driveway is worth more on game day</h2>
+          <p class="section-lede">
+            You set the price. Parkly keeps a flat 15% and you keep the rest: list a spot for $15 and
+            you get $12.75. No listing fees and no monthly fees.
+          </p>
+          <ul class="hero-points" role="list">
+            <li><span class="check" aria-hidden="true"></span>Payouts to your bank through Stripe</li>
+            <li><span class="check" aria-hidden="true"></span>Pause or remove a listing any time</li>
+            <li><span class="check" aria-hidden="true"></span>Sell one space or a whole lot</li>
+          </ul>
+        </div>
+
+        <form class="calculator" aria-labelledby="calc-title" onsubmit="return false">
+          <h3 id="calc-title">Estimate your earnings</h3>
+          <label class="field">
+            <span>Price per space</span>
+            <span class="money-input"><span aria-hidden="true">$</span><input id="calc-price" type="number" inputmode="decimal" min="1" max="500" step="1" value="15"></span>
+          </label>
+          <div class="field-row">
+            <label class="field">
+              <span>Spaces</span>
+              <input id="calc-spaces" type="number" inputmode="numeric" min="1" max="50" step="1" value="1">
+            </label>
+            <label class="field">
+              <span>Events a month</span>
+              <input id="calc-events" type="number" inputmode="numeric" min="1" max="31" step="1" value="4">
+            </label>
+          </div>
+          <dl class="breakdown" aria-live="polite">
+            <div><dt>Driver pays</dt><dd id="calc-total">$15.00</dd></div>
+            <div><dt>Parkly fee (15%)</dt><dd id="calc-fee">−$2.25</dd></div>
+            <div class="breakdown-total"><dt>You receive per event</dt><dd id="calc-payout">$12.75</dd></div>
+          </dl>
+          <p class="calc-month">About <strong id="calc-month">$51.00</strong> a month if every space sells.</p>
+        </form>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="section section-alt">
+      <div class="container container-narrow">
+        <div class="section-head">
+          <p class="eyebrow">FAQ</p>
+          <h2>Questions, answered</h2>
+        </div>
+        <div class="faq">
+          <details>
+            <summary>How much does Parkly cost?</summary>
+            <p>For drivers, the price you see is the price you pay. For hosts, Parkly keeps 15% of each sale, so a $15 spot pays you $12.75. There are no listing or monthly fees.</p>
+          </details>
+          <details>
+            <summary>How do payments work?</summary>
+            <p>Drivers pay by card in the app. Payments are processed by Stripe, which also pays hosts directly to their bank account. Parkly never sees or stores card numbers.</p>
+          </details>
+          <details>
+            <summary>What do hosts need to start selling?</summary>
+            <p>A Parkly account and a quick payout setup with Stripe, which takes a few minutes and needs your bank details. After that you can list spots for any upcoming event.</p>
+          </details>
+          <details>
+            <summary>Can someone else book the spot I’m paying for?</summary>
+            <p>No. When you start checkout, the space is held for you, so two people can’t buy the last spot. If you leave without paying, it’s released for someone else.</p>
+          </details>
+          <details>
+            <summary>Am I allowed to rent out my driveway?</summary>
+            <p>In many places, yes, but rules vary. Check your city’s rules and any HOA or lease terms before you list. You must own the space or have permission to rent it.</p>
+          </details>
+          <details>
+            <summary>Where is Parkly available?</summary>
+            <p>Parkly is starting in Detroit, around Little Caesars Arena, Ford Field and the Fox Theatre, with more cities to follow.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section id="get-the-app" class="section">
+      <div class="container">
+        <div class="cta">
+          <img src="assets/logo.svg" alt="" width="56" height="56">
+          <h2>Parkly is coming soon to iPhone and Android</h2>
+          <p>We’re getting ready for launch in Detroit. Check back here for the download links.</p>
+          <div class="store-buttons">
+            <span class="store-button" aria-disabled="true">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.4 12.6c0-2.3 1.9-3.4 2-3.5-1.1-1.6-2.8-1.8-3.4-1.8-1.4-.1-2.8.9-3.5.9-.7 0-1.8-.9-3-.8-1.5 0-3 .9-3.8 2.3-1.6 2.8-.4 7 1.2 9.3.8 1.1 1.7 2.4 2.9 2.3 1.2 0 1.6-.7 3-.7s1.8.7 3 .7c1.3 0 2.1-1.1 2.8-2.3.9-1.3 1.3-2.6 1.3-2.6s-2.5-1-2.5-3.8zM14.1 5.8c.6-.8 1.1-1.9 1-3-.9 0-2.1.6-2.7 1.4-.6.7-1.1 1.8-1 2.9 1 .1 2.1-.5 2.7-1.3z"/></svg>
+              <span><small>Coming soon</small>iPhone</span>
+            </span>
+            <span class="store-button" aria-disabled="true">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3.5v17l9-8.5zM14.2 11L5.6 2.9l10.9 6.3zm0 2l2.3 2.1-10.9 6.3zm3.8-3.1l2.6 1.5c.6.4.6 1.2 0 1.6l-2.6 1.5-2.5-2.3z"/></svg>
+              <span><small>Coming soon</small>Android</span>
+            </span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a class="brand" href="./"><img src="assets/logo.svg" alt="" width="28" height="28"><span>Parkly</span></a>
+        <p>Event parking from the neighbors.</p>
+      </div>
+      <nav class="footer-nav" aria-label="Footer">
+        <a href="support.html">Support</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="terms.html">Terms</a>
+      </nav>
+    </div>
+    <div class="container footer-legal">
+      <p>© <span data-year>2026</span> Parkly. Parkly is not affiliated with any team, league or venue. Event names in the app screenshots are examples.</p>
+    </div>
+  </footer>
+</body>
+</html>
