@@ -1,6 +1,6 @@
-# parkly-website
+# Erudite 42 website
 
-The public website for **Parkly**, an event-parking marketplace. The site explains what Parkly does; the [app](https://github.com/sidamarnath/Erudite42-Parkly) is where people actually list and book spots.
+The public website for **Erudite 42** and its product **Parkly**, an event-parking marketplace. The Parkly pages explain what it does; the [app](https://github.com/sidamarnath/Erudite42-Parkly) is where people actually list and book spots.
 
 It's built with React and TypeScript, using [Vite](https://vite.dev). The build turns every page into a static HTML file, so it can be hosted anywhere.
 
@@ -8,7 +8,9 @@ It's built with React and TypeScript, using [Vite](https://vite.dev). The build 
 
 | Address | Component | What it is |
 |---|---|---|
-| `index.html` | `src/pages/HomePage.tsx` | Home page: how it works, features, host earnings calculator, FAQ |
+| `index.html` | `src/pages/CompanyPage.tsx` | Erudite 42 home page |
+| `about.html` | `src/pages/AboutPage.tsx` | About Us (blank for now) |
+| `parkly.html` | `src/pages/ParklyPage.tsx` | Parkly: how it works, features, host earnings calculator, FAQ |
 | `support.html` | `src/pages/SupportPage.tsx` | Help for drivers and hosts |
 | `privacy.html` | `src/pages/PrivacyPage.tsx` | Privacy policy (draft) |
 | `terms.html` | `src/pages/TermsPage.tsx` | Terms of service (draft) |
@@ -53,14 +55,15 @@ To use your own domain later (for example `parkly.com`), add it under **Settings
 
 ## Editing
 
-- **Text:** home page sections are in `src/components/`, and the other pages are in `src/pages/`.
+- **Text:** the Erudite 42 home page, support, privacy and terms are in `src/pages/`. The sections of the Parkly page are in `src/components/parkly/`.
+- **Products menu:** add products in `src/components/company/products.ts`.
 - **Page titles and descriptions:** the HTML files in the project root.
-- **Colors and layout:** `src/styles.css`. The colors match the app.
-- **Earnings calculator:** `src/components/EarningsCalculator.tsx`, with the math in `src/lib/earnings.ts`. It uses the same 15% fee as the app.
-- **App screenshots:** `public/assets/screens/`. They're taken from the app's demo mode at 390×844 (2x).
+- **Colors and layout:** `src/company.css` for the top bar and Erudite 42 home page, `src/styles.css` for Parkly. Parkly is cherry red here, while the app is still green.
+- **Earnings calculator:** `src/components/parkly/EarningsCalculator.tsx`, with the math in `src/lib/earnings.ts`. It uses the same 15% fee as the app.
+- **App screenshots:** `public/assets/screens/`. They're taken from the app's demo mode at 390×844 (2x), then recolored from green to cherry red. Retake them if the app's colors change.
 
 ## Before launch
 
 - Have a lawyer review the privacy policy and terms, and remove the "draft" notices.
 - Add a support email to `src/pages/SupportPage.tsx`.
-- Replace the "Coming soon" store buttons in `src/components/GetTheApp.tsx` with App Store and Google Play links.
+- Replace the "Coming soon" store buttons in `src/components/parkly/GetTheApp.tsx` with App Store and Google Play links.

@@ -3,13 +3,13 @@ import { useState } from 'react';
 export function Header({ isHome }: { isHome: boolean }) {
   const [menuOpen, setMenuOpen] = useState(false);
   const closeMenu = () => setMenuOpen(false);
-  const home = isHome ? '' : './';
+  const home = isHome ? '' : 'parkly.html';
 
   return (
     <header className="site-header">
       <div className="container header-inner">
-        <a className="brand" href="./" aria-label="Parkly home">
-          <img src="assets/logo.svg" alt="" width="32" height="32" />
+        <a className="brand" href="parkly.html" aria-label="Parkly home">
+          <img src="assets/parkly-logo.svg" alt="" width="32" height="32" />
           <span>Parkly</span>
         </a>
         <button

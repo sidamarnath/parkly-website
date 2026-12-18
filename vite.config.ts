@@ -30,7 +30,7 @@ export default defineConfig({
   plugins: [react(), prerender()],
   build: {
     rolldownOptions: {
-      input: ['index.html', 'support.html', 'privacy.html', 'terms.html'],
+      input: ['index.html', 'about.html', 'parkly.html', 'support.html', 'privacy.html', 'terms.html'],
     },
   },
 });

@@ -23,7 +23,7 @@ export function GetTheApp() {
     <section id="get-the-app" className="section">
       <div className="container">
         <div className="cta">
-          <img src="assets/logo.svg" alt="" width="56" height="56" />
+          <img src="assets/parkly-logo.svg" alt="" width="56" height="56" />
           <h2>Parkly is coming soon to iPhone and Android</h2>
           <p>We’re getting ready for launch in Detroit. Check back here for the download links.</p>
           <div className="store-buttons">

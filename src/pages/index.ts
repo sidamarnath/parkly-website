@@ -1,12 +1,16 @@
 import type { ComponentType } from 'react';
-import { HomePage } from './HomePage';
+import { AboutPage } from './AboutPage';
+import { CompanyPage } from './CompanyPage';
+import { ParklyPage } from './ParklyPage';
 import { PrivacyPage } from './PrivacyPage';
 import { SupportPage } from './SupportPage';
 import { TermsPage } from './TermsPage';
 
 /** Keys match the data-page attribute in each HTML file. */
 const pages = new Map<string, ComponentType>([
-  ['home', HomePage],
+  ['company', CompanyPage],
+  ['about', AboutPage],
+  ['parkly', ParklyPage],
   ['support', SupportPage],
   ['privacy', PrivacyPage],
   ['terms', TermsPage],

@@ -1,4 +1,4 @@
-import { DocLayout } from '../components/DocLayout';
+import { DocLayout } from '../components/parkly/DocLayout';
 
 export function SupportPage() {
   return (
