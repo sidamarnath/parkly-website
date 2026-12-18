@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { estimateEarnings, formatMoney } from '../lib/earnings';
+import { estimateEarnings, formatMoney } from '../../lib/earnings';
 
 export function EarningsCalculator() {
   // Kept as text so a field can be empty while someone is typing.
